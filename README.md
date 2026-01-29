@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello there! 🧔🏼👋🏻
 
 # 💫 About Me:
 Engineering student passionate about **data science**,  aeronautics and sustainability, especially the **renewable energy** sector. Focused on continuously learning.
